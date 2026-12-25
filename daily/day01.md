@@ -61,16 +61,36 @@ LLMs are trained through three main stages:
 2. Instruction Tuning: The model learns to follow human instructions.
 3. RLHF: Reinforcement Learning from Human Feedback helps improve the model using human preferences.
 
-## 6. Tokens and Context Window
+## 6. Same Question Experiment
 
-- Token: A small piece of text processed by an LLM.
-- Context Window: The amount of information an LLM can process in one interaction.
+Question:
+What is Data Analytics? Explain it to a complete beginner with a simple example.
 
-## 7. What is Hallucination?
+First answer:
+The AI explained Data Analytics in one way.
 
-Hallucination happens when an AI generates incorrect or made-up information but presents it confidently.
+Second answer:
+The AI gave a different explanation and used different wording or examples.
 
-We should verify important AI-generated information using reliable sources.
+Difference:
+Both answers explained the same topic, but the wording, explanation and examples were different.
+
+Conclusion:
+I learned that an LLM can generate different responses even when the same question is asked twice.
+
+## 7. Hallucination Experiment
+
+Question:
+What is the latest official announcement about Hyderabad Metro services today?
+
+AI Response:
+The AI provided information about Hyderabad Metro services.
+
+Verified Information:
+I checked the information using the official Hyderabad Metro website.
+
+Conclusion:
+The AI response was correct in this experiment. I learned that AI-generated information should always be verified using reliable sources.
 
 ## 8. History of Language Models
 

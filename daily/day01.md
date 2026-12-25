@@ -123,6 +123,21 @@ The AI explained Data Analytics in one way.
 Second answer:
 The AI gave a different explanation and used different wording or examples.
 
+## Experiment 2: Finding an AI Hallucination
+
+Question:
+What is the latest official announcement about Hyderabad Metro services today?
+
+AI Response:
+The AI provided information about Hyderabad Metro services.
+
+Verified Information:
+I checked the information using the official Hyderabad Metro website.
+
+Conclusion:
+The AI response was correct in this experiment. I learned that AI-generated information should always be verified using reliable sources.
+
+
 Difference:
 Both answers explained the same topic, but the wording, explanation and examples were different.
 

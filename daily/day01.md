@@ -116,3 +116,15 @@ Today I learned about AI agents, chatbots, Artificial Intelligence, Machine Lear
 I also understood how LLMs are trained, what tokens and context windows mean, and why AI-generated information should be verified.
 
 This knowledge will help me build StudyBuddy, an AI-powered personal tutor for beginners in Data Analytics.
+
+First answer:
+The AI explained Data Analytics in one way.
+
+Second answer:
+The AI gave a different explanation and used different wording or examples.
+
+Difference:
+Both answers explained the same topic, but the wording, explanation and examples were different.
+
+Conclusion:
+I learned that an LLM can generate different responses even when the same question is asked twice.

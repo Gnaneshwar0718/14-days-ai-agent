@@ -61,6 +61,9 @@ LLMs are trained through three main stages:
 2. Instruction Tuning: The model learns to follow human instructions.
 3. RLHF: Reinforcement Learning from Human Feedback helps improve the model using human preferences.
 
+## 6. Tokens and Context Window
+
+-
 ## 6. Same Question Experiment
 
 Question:
@@ -77,6 +80,7 @@ Both answers explained the same topic, but the wording, explanation and examples
 
 Conclusion:
 I learned that an LLM can generate different responses even when the same question is asked twice.
+
 
 ## 7. Hallucination Experiment
 
@@ -136,30 +140,3 @@ Today I learned about AI agents, chatbots, Artificial Intelligence, Machine Lear
 I also understood how LLMs are trained, what tokens and context windows mean, and why AI-generated information should be verified.
 
 This knowledge will help me build StudyBuddy, an AI-powered personal tutor for beginners in Data Analytics.
-
-First answer:
-The AI explained Data Analytics in one way.
-
-Second answer:
-The AI gave a different explanation and used different wording or examples.
-
-## Experiment 2: Finding an AI Hallucination
-
-Question:
-What is the latest official announcement about Hyderabad Metro services today?
-
-AI Response:
-The AI provided information about Hyderabad Metro services.
-
-Verified Information:
-I checked the information using the official Hyderabad Metro website.
-
-Conclusion:
-The AI response was correct in this experiment. I learned that AI-generated information should always be verified using reliable sources.
-
-
-Difference:
-Both answers explained the same topic, but the wording, explanation and examples were different.
-
-Conclusion:
-I learned that an LLM can generate different responses even when the same question is asked twice.
